@@ -26,7 +26,7 @@
         "@nuxt/content": "^3.17.0",
         "@nuxt/eslint": "^1.17.0",
         "@nuxt/icon": "^2.6.3",
-        "@nuxthub/core": "^0.10.12",
+        "@nuxthub/core": "^0.10.13",
         "@tailwindcss/vite": "^4.3.5",
         "@vueuse/core": "^14.4.0",
         "@vueuse/nuxt": "^14.4.0",
