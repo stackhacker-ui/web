@@ -57,7 +57,7 @@
         "shadcn-vue": "^2.9.0",
         "shadcn-vue-registry": "0.0.0-beta.11",
         "shiki": "^3.23.0",
-        "tinyexec": "^1.5.0",
+        "tinyexec": "^1.5.1",
         "tsx": "^4.23.15",
         "typescript": "^5.9.3",
         "vue-tsc": "3.4.0"
